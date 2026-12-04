@@ -1,0 +1,38 @@
+# VibeSafe Builder
+
+> VibeSafe Builder (vibesafebuilder.com) is an AI app builder: you describe an app in plain English and it writes a working web app. It shows a cost estimate before every generation, lets you set a spend cap, keeps every version with one-click rollback, and scans every build with a security gate (Launch Check) before you publish. It is made by SG Digital Ventures LLC (Wyoming, USA). It is a separate product from VibeSafe (vibesafe.info), an AI code security scanner by the same company.
+
+Plans: bring your own Anthropic API key with no platform fee; Managed at $15/month with $10 of usage included and a hard cap (no overage charges); and a free first build with no card and no key, on a lighter model.
+
+## Product
+
+- [Home](https://vibesafebuilder.com/): what the builder does and who it is for
+- [How it works](https://vibesafebuilder.com/how-it-works.html): cost estimates, spend caps, rollback and security scanning
+- [Pricing](https://vibesafebuilder.com/pricing.html): free first build, bring your own key, or $15/month Managed
+- [Templates](https://vibesafebuilder.com/templates.html): 16 free starter app templates
+- [Interactive demo](https://vibesafebuilder.com/demo.html): try the builder without an account
+- [Security](https://vibesafebuilder.com/security.html): how builds and published apps are protected
+- [Compare AI app builders](https://vibesafebuilder.com/compare.html): an honest comparison, including when to pick another tool
+
+## Docs
+
+- [User guide](https://vibesafebuilder.com/user-guide.html): how to use every part of the builder
+- [FAQ](https://vibesafebuilder.com/faq.html): common questions about plans, costs, data and publishing
+- [Deploy guide](https://vibesafebuilder.com/deploy-guide.html): where to host an AI-built app
+
+## Guides
+
+- [What is VibeSafe Builder?](https://vibesafebuilder.com/blog/what-is-vibesafe-builder.html)
+- [How to build your first app with AI](https://vibesafebuilder.com/blog/how-to-build-your-first-app-with-ai.html)
+- [AI app pre-launch checklist: 25 checks](https://vibesafebuilder.com/blog/ai-app-builder-checklist.html)
+- [Where your AI app builder credits go](https://vibesafebuilder.com/blog/where-your-ai-credits-go.html)
+- [The AI doom loop: why fixes keep breaking the same thing](https://vibesafebuilder.com/blog/ai-doom-loop.html)
+- [Is your AI-built app exposing its database?](https://vibesafebuilder.com/blog/ai-app-security-database-leaks.html)
+- [Slopsquatting: AI-hallucinated packages](https://vibesafebuilder.com/blog/slopsquatting-ai-hallucinated-packages.html)
+- [The AI app builder lock-in trap](https://vibesafebuilder.com/blog/ai-app-builder-lock-in.html)
+- [What happens to an AI-built app six months later](https://vibesafebuilder.com/blog/ai-built-app-six-months-later.html)
+
+## Optional
+
+- [About](https://vibesafebuilder.com/about.html): the company behind the builder
+- [Privacy and terms](https://vibesafebuilder.com/legal.html)
